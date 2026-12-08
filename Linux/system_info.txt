@@ -1,0 +1,3 @@
+MINGW64_NT-10.0-19045 DESKTOP-TFV7CTR 3.6.12-d25c02bd.x86_64 2026-11-13 15:51 UTC x86_64 Msys
+/c/Users/JAI AMBEY/OneDrive/Desktop/DeveloperPortfolio
+JAI AMBEY
